@@ -1,0 +1,13 @@
+supply_ratio,rule,blocking_pairs_per_epoch,mean_wait_s,match_rate
+0.05,gale_shapley,0.0,45.215,0.05
+0.05,greedy,2025.782,535.464,0.043
+0.05,welfare,3.848,42.596,0.05
+0.1,gale_shapley,0.0,37.078,0.101
+0.1,greedy,3699.104,414.53,0.09
+0.1,welfare,11.677,34.433,0.101
+0.2,gale_shapley,0.0,32.396,0.201
+0.2,greedy,6279.667,291.302,0.187
+0.2,welfare,25.824,30.543,0.202
+0.5,gale_shapley,0.0,29.427,0.496
+0.5,greedy,9099.594,128.658,0.483
+0.5,welfare,66.848,27.668,0.496

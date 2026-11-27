@@ -1,0 +1,48 @@
+{
+  "file": "yellow_tripdata_2016-01.csv",
+  "month": "2016-01",
+  "days": 31,
+  "trips_in_month": 10906858,
+  "trips_kept": 10659102,
+  "share_kept": 0.9773,
+  "trip_miles_median": 1.7,
+  "trip_miles_mean": 2.899,
+  "trip_miles_p90": 6.5,
+  "share_trips_under_3_miles": 0.739,
+  "corr_metered_vs_straight_km": 0.9689,
+  "metered_to_straight_ratio_median": 1.311,
+  "pickup_lat_range": [
+    40.506,
+    40.9199
+  ],
+  "pickup_lon_range": [
+    -74.2668,
+    -73.6803
+  ],
+  "hourly_trips_per_day": [
+    12775.29,
+    9687.9,
+    7394.19,
+    5455.81,
+    4051.65,
+    3598.32,
+    7622.16,
+    13050.55,
+    15852.55,
+    15868.61,
+    15503.68,
+    16211.42,
+    17267.06,
+    17154.94,
+    18149.55,
+    18193.61,
+    16494.97,
+    19094.84,
+    22325.58,
+    22031.42,
+    20142.52,
+    19614.03,
+    18751.19,
+    15542.29
+  ]
+}
